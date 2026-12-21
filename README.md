@@ -1,8 +1,8 @@
 # The Ninth Bell — 1 flooded vault, 3 chained locks, clock-hand clue, keypad + dial, 4 named finds, stall-only hints
 
 [![make.fun · best-escape-room-game-20261221-1600](https://make.fun/badge/best-escape-room-game-20261221-1600.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
-[![make.fun · rank](https://make.fun/badge/best-escape-room-game-20261221-1600/rank/calonrajaofficial/the-ninth-bell-escape.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
-[![make.fun · reward](https://make.fun/badge/best-escape-room-game-20261221-1600/reward/calonrajaofficial/the-ninth-bell-escape.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
+[![rank](https://make.fun/badge/best-escape-room-game-20261221-1600/calonrajaofficial/the-ninth-bell-escape/rank.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
+[![reward](https://make.fun/badge/best-escape-room-game-20261221-1600/calonrajaofficial/the-ninth-bell-escape/reward.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
 
 A single-frame canvas escape room. You are locked in a clockmaker's vault
 that is slowly flooding: dark teal stone, brass everywhere, and one red bell
